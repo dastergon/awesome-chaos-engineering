@@ -154,6 +154,7 @@ A curated list of awesome [Chaos Engineering](http://principlesofchaos.org/) res
 * [Pod-Reaper](https://github.com/target/pod-reaper) - A rules based pod killing container. Pod-Reaper was designed to kill pods that meet specific conditions that can be used for Chaos testing in Kubernetes.
 * [Muxy](https://github.com/mefellows/muxy/) - A chaos testing tool for simulating a real-world distributed system failures.
 * [Toxiproxy](https://github.com/Shopify/toxiproxy) - A TCP proxy to simulate network and system conditions for chaos and resiliency testing.
+* [DarkGuardian](https://github.com/7Lavero/darkguardian) - A local HTTP/HTTPS chaos proxy with deterministic trace replay and ddmin shrinking.
 * Chaos engineering for Docker:
   * [Pumba](https://github.com/gaia-adm/pumba) - Chaos testing and network emulation for Docker containers (and clusters).
   * [Blockade](https://github.com/worstcase/blockade) - Docker-based utility for testing network failures and partitions in distributed applications.
